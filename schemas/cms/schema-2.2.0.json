@@ -87,7 +87,7 @@
                                     "W3C", "W3C-20150513", "Watcom-1.0", "WordNet", "Xnet", "Zlib", "ZPL-2.0",
                                     "ZPL-2.1", "Other", "None"
                                 ],
-                                "description": "An abbreviation for the name of the license"
+                                "description": "The SPDX license identifier for the software license. Full list here: https://opensource.org/blog/osi-adopts-spdx-ids-for-license-urls"
                             },
                             "URL": {
                                 "type": "string",
