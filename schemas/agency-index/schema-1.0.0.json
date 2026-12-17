@@ -1,5 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://gsa-share-it.github.io/codejson-schemas/schemas/agency-index/schema-1.0.0.json",
     "title": "Agency Source Code Inventory",
     "description": "A centralized inventory of an agency's software portfolio",
     "type": "object",
